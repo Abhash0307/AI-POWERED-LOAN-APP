@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaralLoan Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>🏦 SaralLoan Sahayak</h2>
+            </div>
+            <div class="chat-box" id="chat-box">
+                </div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+        <div class="form-container">
+            <h3>Live Loan Application</h3>
+            <div class="form-card">
+                <div class="form-field">
+                    <label>Full Name:</label>
+                    <span id="form-full_name">...</span>
+                </div>
+                <div class="form-field">
+                    <label>Age:</label>
+                    <span id="form-age">...</span>
+                </div>
+                <div class="form-field">
+                    <label>Mobile Number:</label>
+                    <span id="form-mobile_number">...</span>
+                </div>
+                <div class="form-field">
+                    <label>Loan Amount (₹):</label>
+                    <span id="form-loan_amount">...</span>
+                </div>
+                <div class="form-field">
+                    <label>Purpose of Loan:</label>
+                    <span id="form-loan_purpose">...</span>
+                </div>
+            </div>
+            <div class="status" id="status">
+                Waiting for input...
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
